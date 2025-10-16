@@ -1,0 +1,231 @@
+/* Ant Design Component Overrides */
+
+/* Sidebar styles */
+.ant-layout-sider {
+  background: linear-gradient(180deg, #1a252f 0%, #2c3e50 100%) !important;
+  box-shadow: 4px 0 12px rgba(0, 0, 0, 0.15);
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  z-index: 1000;
+}
+
+.ant-menu-dark {
+  background: transparent !important;
+}
+
+.ant-menu-item {
+  margin: 4px 12px !important;
+  border-radius: 8px !important;
+  transition: all 0.3s ease !important;
+}
+
+.ant-menu-item:hover {
+  background: rgba(255, 255, 255, 0.08) !important;
+  transform: translateX(4px);
+}
+
+.ant-menu-item-selected {
+  background: linear-gradient(135deg, #2196f3 0%, #1976d2 100%) !important;
+  box-shadow: 0 4px 12px rgba(33, 150, 243, 0.3) !important;
+}
+
+/* Custom Sidebar Enhancements */
+.custom-sidebar {
+  position: fixed !important;
+  left: 0;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.sidebar-logo {
+  padding: 24px 20px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 16px;
+}
+
+.sidebar-logo h2 {
+  color: #ffffff;
+  font-size: 1.4em;
+  font-weight: 600;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.custom-menu {
+  padding: 8px 0;
+}
+
+.custom-menu-item a {
+  color: #b8c5d6 !important;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.custom-menu-item:hover a {
+  color: #ffffff !important;
+}
+
+.ant-menu-item-selected a {
+  color: #ffffff !important;
+}
+
+.ant-menu-item .anticon {
+  font-size: 1.1em;
+  transition: transform 0.3s ease;
+}
+
+.ant-menu-item:hover .anticon {
+  transform: scale(1.1);
+}
+
+/* Scrollbar styling for sidebar */
+.custom-sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-sidebar::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.custom-sidebar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+}
+
+.custom-sidebar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Card styles */
+.ant-card {
+  margin: 24px;
+  width: 380px;
+  display: inline-block;
+  border-radius: 16px !important;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07), 0 1px 3px rgba(0, 0, 0, 0.06) !important;
+  border: 1px solid rgba(0, 0, 0, 0.04) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.ant-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, #2196f3 0%, #1976d2 100%);
+  transform: scaleY(0);
+  transition: transform 0.3s ease;
+  z-index: 1;
+}
+
+.ant-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12), 0 4px 8px rgba(0, 0, 0, 0.08) !important;
+  border-color: rgba(33, 150, 243, 0.1) !important;
+}
+
+.ant-card:hover::before {
+  transform: scaleY(1);
+}
+
+.ant-card-head-title {
+  font-size: 1.5em;
+  font-weight: 600;
+  color: #1a252f;
+  letter-spacing: -0.02em;
+}
+
+.ant-card-body {
+  color: #5a6c7d;
+  line-height: 1.7;
+}
+
+/* Button styles */
+.ant-btn-primary {
+  background: linear-gradient(135deg, #2196f3 0%, #1976d2 100%) !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 12px 28px !important;
+  height: auto !important;
+  font-weight: 500 !important;
+  box-shadow: 0 2px 8px rgba(33, 150, 243, 0.3) !important;
+  transition: all 0.3s ease !important;
+}
+
+.ant-btn-primary:hover {
+  background: linear-gradient(135deg, #1976d2 0%, #1565c0 100%) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(33, 150, 243, 0.4) !important;
+}
+
+.ant-btn-primary:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(33, 150, 243, 0.3) !important;
+}
+
+/* Form base styles - Compact by default */
+.form-container {
+  padding: 20px;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07), 0 1px 3px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+}
+
+.form-container .ant-form-item-label {
+  font-weight: 500;
+  color: #1a252f;
+}
+
+.form-container .ant-input,
+.form-container .ant-select-selector {
+  border-radius: 8px !important;
+  border: 1px solid #e0e0e0 !important;
+  transition: all 0.3s ease !important;
+}
+
+.form-container .ant-input:hover,
+.form-container .ant-select-selector:hover {
+  border-color: #2196f3 !important;
+}
+
+.form-container .ant-input:focus,
+.form-container .ant-select-focused .ant-select-selector {
+  border-color: #2196f3 !important;
+  box-shadow: 0 0 0 2px rgba(33, 150, 243, 0.1) !important;
+}
+
+.form-container .ant-form-item {
+  margin-bottom: 16px;
+}
+
+/* Small form modifier */
+.form-container.form-small {
+  max-width: 400px;
+  padding: 16px;
+}
+
+/* Specific styling for InitialMigrationForm cards */
+.InitialMigrationForm .ant-card {
+  background-color: #f5f5f5;
+}
+
+/* Layout content area */
+.ant-layout-content {
+  background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+  margin-left: 240px; /* Match sidebar width */
+  padding: 20px;
+  min-height: 100vh;
+}
